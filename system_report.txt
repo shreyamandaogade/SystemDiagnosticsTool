@@ -1,0 +1,29 @@
+Adaptive CLI System Diagnostics Report
+====================================
+
+SYSTEM INFORMATION
+OS: Windows
+OS Version: 10.0.26200
+Machine: AMD64
+Processor: Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+
+CPU INFORMATION
+CPU Usage: 3.4
+CPU Cores: 12
+
+MEMORY INFORMATION
+Total RAM (GB): 15.72
+Used RAM (GB): 11.81
+RAM Usage (%): 75.1
+
+DISK INFORMATION
+Total Disk (GB): 174.26
+Free Disk (GB): 26.78
+Disk Usage (%): 84.6
+
+NETWORK INFORMATION
+Hostname: Galaxy
+IP Address: 172.25.217.169
+
+SYSTEM SUGGESTIONS
+- System is running normally.
